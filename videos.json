@@ -1,0 +1,182 @@
+[
+  
+  {
+    "title": "Lightning Fury Amazon — T3 Mapping",
+    "class": "Amazon",
+    "account": "ExampleCreator",
+    "character": "LightningFury",
+    "date": "2026-11-07",
+    "tags": ["Mapping", "Build Guide", "Post Season 13"],
+    "description": "A look at a fast Javazon setup clearing high-tier maps.",
+    "url": "https://www.youtube.com/"
+  },
+  {
+    "title": "Lightning Fury Amazon — T3 Mapping",
+    "class": "Amazon",
+    "account": "ExampleCreator",
+    "character": "LightningFury",
+    "date": "2026-11-07",
+    "tags": ["Mapping", "Build Guide", "Post Season 13"],
+    "description": "A look at a fast Javazon setup clearing high-tier maps.",
+    "url": "",
+    "sample": true
+  },
+  {
+    "title": "Bowazon Build Guide: Skills, Gear & Merc",
+    "class": "Amazon",
+    "account": "SanctuaryRunner",
+    "character": "Bowazon",
+    "date": "2026-11-03",
+    "tags": ["Build Guide", "General Gameplay", "Season 13"],
+    "description": "A full walkthrough of the build from leveling into endgame.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+  {
+    "title": "Wake of Fire Assassin — Map Clear Showcase",
+    "class": "Assassin",
+    "account": "ShadowStep",
+    "character": "WakeOfFire",
+    "date": "2026-11-06",
+    "tags": ["Mapping", "General Gameplay"],
+    "description": "Fire traps in action across a variety of map layouts.",
+    "url": "",
+    "sample": true
+  },
+  {
+    "title": "Uber Tristram on a Kicksin",
+    "class": "Assassin",
+    "account": "ExampleCreator",
+    "character": "Kicksin",
+    "date": "2026-10-29",
+    "tags": ["Ubers", "Build Guide"],
+    "description": "Gear choices and a complete Uber encounter.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+  {
+    "title": "Whirlwind Barbarian T3 Map Run",
+    "class": "Barbarian",
+    "account": "SpinToWin",
+    "character": "Whirlwind",
+    "date": "2026-11-05",
+    "tags": ["Mapping", "General Gameplay"],
+    "description": "A full map run with the gear shown at the end.",
+    "url": "",
+    "sample": true
+  },
+  {
+    "title": "Barbarian Leveling — Fresh Start to Hell",
+    "class": "Barbarian",
+    "account": "OldSchoolPoD",
+    "character": "FreshStart",
+    "date": "2026-10-25",
+    "tags": ["Leveling", "Build Guide"],
+    "description": "Route, skills, and early gear recommendations.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+  {
+    "title": "Fireclaw Druid vs. Uber Bosses",
+    "class": "Druid",
+    "account": "OakSage",
+    "character": "Fireclaw",
+    "date": "2026-11-07",
+    "tags": ["Ubers", "Build Guide"],
+    "description": "A practical look at the setup and the fights.",
+    "url": "",
+    "sample": true
+  },
+  {
+    "title": "T3 Mapping with Wind Druid",
+    "class": "Druid",
+    "account": "OakSage",
+    "character": "WindDruid",
+    "date": "2026-10-31",
+    "tags": ["Mapping", "General Gameplay"],
+    "description": "Wind skills clearing a full map.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+
+  {
+    "title": "Poison Nova Necro — DClone Fight",
+    "class": "Necromancer",
+    "account": "BoneCollector",
+    "character": "PoisonNova",
+    "date": "2026-11-02",
+    "tags": ["DClone", "Build Guide"],
+    "description": "Build overview followed by a DClone attempt.",
+    "url": "",
+    "sample": true
+  },
+  {
+    "title": "Summon Necro: From Normal to Hell",
+    "class": "Necromancer",
+    "account": "MinionMaster",
+    "character": "Summoner",
+    "date": "2026-10-22",
+    "tags": ["Leveling", "Build Guide"],
+    "description": "A beginner-friendly progression guide.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+  {
+    "title": "FoH Paladin Mapping Showcase",
+    "class": "Paladin",
+    "account": "HolyBolt",
+    "character": "FistOfHeavens",
+    "date": "2026-11-04",
+    "tags": ["Mapping", "General Gameplay"],
+    "description": "Fast clears and a quick gear breakdown.",
+    "url": "",
+    "sample": true
+  },
+
+
+
+
+
+
+  {
+    "title": "Blizzard Sorc — DClone Strategy",
+    "class": "Sorceress",
+    "account": "ColdSnap",
+    "character": "Blizzard",
+    "date": "2026-10-30",
+    "tags": ["DClone", "General Gameplay"],
+    "description": "Positioning, skill rotation, and fight footage.",
+    "url": "",
+    "sample": true
+  }
+]

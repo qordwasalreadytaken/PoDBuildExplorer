@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Community-made Path of Diablo videos, guides and showcases.">
+  <title>Path of Diablo - Community Videos</title>
+  <link rel="icon" href="icons/pod.ico">
+  <link rel="stylesheet" href="css/videos.css">
+  <script src="js/videos.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="icons/pod-logo.png" alt="Path of Diablo">
+      <div class="title-panel">
+        <p class="eyebrow">From the community</p>
+        <h1>Community Videos</h1>
+        <p>Guides, boss runs, and adventures from the players of Sanctuary.</p>
+      </div>
+    </header>
+    <div class="between-section" aria-hidden="true"></div>
+    <main class="main">
+      <div class="intro">
+        <div>
+          <h2>The community showcase</h2>
+          <p>Browse player-made videos by class or subject. Have a video to share? Send me a DM for consideration.</p>
+        </div>
+        <p class="count"><strong id="videoCount">0</strong> videos shown</p>
+      </div>
+      <div class="section-break" aria-hidden="true"><span>Find a video</span></div>
+      <div class="toolbar">
+        <label class="search">Search
+          <input id="search" type="search" placeholder="Title, account, character, or tag">
+        </label>
+        <label>Sort within each class
+          <select id="sort"><option value="newest">Recently added</option><option value="title">Title A-Z</option></select>
+        </label>
+      </div>
+      <div class="filter-group">
+        <div class="filter-label">Classes <span>Select any</span></div>
+        <div class="tagbar" id="classFilters" role="group" aria-label="Filter by class"></div>
+      </div>
+      <div class="filter-group">
+        <div class="filter-label">Tags <span>Match any selected tag</span></div>
+        <div class="tagbar" id="tagFilters" role="group" aria-label="Filter by tag"></div>
+      </div>
+      <p class="status" id="status" role="status" aria-live="polite">Loading videos...</p>
+      <div id="videoSections"></div>
+      <footer>Path of Diablo &middot; Community video archive</footer>
+    </main>
+  </div>
+</body>
+</html>

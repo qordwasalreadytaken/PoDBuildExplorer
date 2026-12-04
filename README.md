@@ -14,6 +14,40 @@ This package contains the build classifier, JSON build definitions, the static p
 - `css/`, `icons/`, `js/`: static assets used by the generated page
 - `BUILD_CLASSIFICATION_FRAMEWORK.md`: design notes for the rule system
 
+## Community videos
+
+`videos.html` loads its archive from `videos.json`. Review video submissions received
+by DM, then add or edit entries in that file. The existing entries are examples,
+not actual submissions; remove them when adding real videos.
+
+Each entry requires a `title`, `class`, Path of Diablo `account`, `date` in
+`YYYY-MM-DD` format (the date added), a non-empty `tags` array, and a public
+HTTP(S) `url`. Valid classes are `Amazon`, `Assassin`, `Barbarian`, `Druid`,
+`Necromancer`, `Paladin`, `Sorceress`, and `Multiple / Other`. The optional
+`character` links to the armory, `description` adds context, and `thumbnail`
+specifies an HTTP(S) image URL. YouTube thumbnails are automatically derived
+from supported video URLs when `thumbnail` is omitted; other videos without a
+thumbnail use a styled placeholder. Tags are generated from the JSON, so new
+tags appear automatically. Select multiple tags to match any of them; class
+and tag filters apply together.
+
+```json
+{
+  "title": "Example build guide",
+  "class": "Druid",
+  "account": "AccountName",
+  "character": "CharacterName",
+  "date": "2026-12-04",
+  "tags": ["Build Guide", "Mapping"],
+  "description": "Gear and a map run.",
+  "url": "https://www.youtube.com/watch?v=VIDEO_ID"
+}
+```
+
+Serve the directory over HTTP when previewing: browsers generally block loading
+the JSON when `videos.html` is opened directly as a `file://` URL. The page
+reports load and data-format errors instead of showing an empty archive.
+
 ## Generate the pages
 
 From the repository root:
@@ -297,4 +331,3 @@ If a build is matching too few characters:
 ## Thoughts
 
  - 
-
