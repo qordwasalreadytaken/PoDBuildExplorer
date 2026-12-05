@@ -27,7 +27,8 @@ HTTP(S) `url`. Valid classes are `Amazon`, `Assassin`, `Barbarian`, `Druid`,
 `character` links to the armory, `description` adds context, and `thumbnail`
 specifies an HTTP(S) image URL. YouTube thumbnails are automatically derived
 from supported video URLs when `thumbnail` is omitted; other videos without a
-thumbnail use a styled placeholder. Tags are generated from the JSON, so new
+thumbnail use a styled placeholder, labeled for Reddit or Twitch when applicable.
+Tags are generated from the JSON, so new
 tags appear automatically. Select multiple tags to match any of them; class
 and tag filters apply together.
 

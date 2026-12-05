@@ -72,12 +72,20 @@ function thumbnailUrl(video) {
   return id && /^[\w-]{11}$/.test(id) ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : "";
 }
 
+function thumbnailPlaceholder(video) {
+  if (video.sample) return `Placeholder sample video, we need real ${video.class} content!!`;
+  const host = new URL(video.url).hostname.toLowerCase();
+  if (host === "reddit.com" || host.endsWith(".reddit.com") || host === "redd.it") return "Reddit Post";
+  if (host === "twitch.tv" || host.endsWith(".twitch.tv")) return "Twitch Video";
+  return "Community video";
+}
+
 function makeCard(video) {
   const card = element("article", "video-card");
   const thumb = video.url ? link(video.url, undefined, "thumbnail") : element("div", "thumbnail");
   if (video.url) thumb.setAttribute("aria-label", `Watch ${video.title} (opens in a new tab)`);
   const imageUrl = thumbnailUrl(video);
-  const fallback = element("span", "thumbnail-placeholder", video.sample ? `Placeholder sample video, we need real ${video.class} content!!` : "Community video");
+  const fallback = element("span", "thumbnail-placeholder", thumbnailPlaceholder(video));
   thumb.appendChild(fallback);
   if (imageUrl) {
     const image = element("img");

@@ -1,28 +1,20 @@
 [
   
+{
+  "title": "Path of Diablo Molten strike amazon",
+  "class": "Amazon",
+  "account": "Cripler",
+  "character": "Cripla",
+  "date": "2026-12-05",
+  "tags": [
+    "HC",
+    "Mapping"
+  ],
+  "description": "Molten strike Amazon on Icy Cavern map on hardcore .",
+  "url": "https://www.youtube.com/watch?v=H6mzfIbSuEY&t=203s",
+  "sample": false
+},
 
-  {
-    "title": "Lightning Fury Amazon — T3 Mapping",
-    "class": "Amazon",
-    "account": "ExampleCreator",
-    "character": "LightningFury",
-    "date": "2026-11-07",
-    "tags": ["Mapping", "Build Guide", "Season 13"],
-    "description": "A look at a fast Javazon setup clearing high-tier maps.",
-    "url": "",
-    "sample": true
-  },
-  {
-    "title": "Bowazon Build Guide: Skills, Gear & Merc",
-    "class": "Amazon",
-    "account": "SanctuaryRunner",
-    "character": "Bowazon",
-    "date": "2026-11-03",
-    "tags": ["Build Guide", "General Gameplay", "Season 13"],
-    "description": "A full walkthrough of the build from leveling into endgame.",
-    "url": "",
-    "sample": true
-  },
 
 
 
@@ -126,18 +118,19 @@
   "url": "https://www.youtube.com/watch?v=gG_gkoGXzqM&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=11",
   "sample": false
 },
+
 {
-  "title": "Flame Dasher on steroids",
+  "title": "Path of diablo Earthshifter fireclaw druid",
   "class": "Druid",
-  "account": "Sethy",
-  "character": "",
+  "account": "Cripler",
+  "character": "Cripocalypse",
   "date": "2026-12-05",
   "tags": [
-    "Season 13",
-    "Dclone"
+    "HC",
+    "Mapping"
   ],
-  "description": "Diablo Clone fight",
-  "url": "https://www.reddit.com/r/pathofdiablo/s/LcZAtKRfcz",
+  "description": "Temple map on hardcore fireclaw/fire elemental druid , using the earthshifter volcano procs",
+  "url": "https://www.youtube.com/watch?v=Aqv_wIb3gD0&t=220s",
   "sample": false
 },
 
@@ -145,30 +138,34 @@
 
 
 
-
-
-  {
-    "title": "Poison Nova Necro — DClone Fight",
-    "class": "Necromancer",
-    "account": "BoneCollector",
-    "character": "PoisonNova",
-    "date": "2026-11-02",
-    "tags": ["DClone", "Build Guide"],
-    "description": "Build overview followed by a DClone attempt.",
-    "url": "",
-    "sample": true
-  },
-  {
-    "title": "Summon Necro: From Normal to Hell",
-    "class": "Necromancer",
-    "account": "MinionMaster",
-    "character": "Summoner",
-    "date": "2026-10-22",
-    "tags": ["Leveling", "Build Guide"],
-    "description": "A beginner-friendly progression guide.",
-    "url": "",
-    "sample": true
-  },
+{
+  "title": "Path of Diablo Psn necromancer",
+  "class": "Necromancer",
+  "account": "Cripler",
+  "character": "Criptor",
+  "date": "2026-12-05",
+  "tags": [
+    "Build Guide",
+    "Mapping"
+  ],
+  "description": "Skill/stat/gear overview + Map run on overgrown ruins On poison necromancer",
+  "url": "https://www.youtube.com/watch?v=_X243q4kTik",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Corps explosion Necro",
+  "class": "Necromancer",
+  "account": "Cripler",
+  "character": "Criptazul",
+  "date": "2026-12-05",
+  "tags": [
+    "Build Guide",
+    "Mapping"
+  ],
+  "description": "Season 13 Corps explotion necromancer skill/stats/gear overview + abyssal Furnace run",
+  "url": "https://www.youtube.com/watch?v=vD_GtTzrvV4",
+  "sample": false
+},
 
 
 
