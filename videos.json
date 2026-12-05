@@ -1,15 +1,6 @@
 [
   
-  {
-    "title": "Lightning Fury Amazon — T3 Mapping",
-    "class": "Amazon",
-    "account": "ExampleCreator",
-    "character": "LightningFury",
-    "date": "2026-11-07",
-    "tags": ["Mapping", "Build Guide", "Season 13"],
-    "description": "A look at a fast Javazon setup clearing high-tier maps.",
-    "url": "https://www.youtube.com/"
-  },
+
   {
     "title": "Lightning Fury Amazon — T3 Mapping",
     "class": "Amazon",
@@ -216,6 +207,21 @@
   "url": "https://www.youtube.com/watch?v=eZwWBbcYyd8",
   "sample": false
 },
+{
+  "title": "Path of Diablo season 13 FOH Pala",
+  "class": "Paladin",
+  "account": "Cripler",
+  "character": "Cripler",
+  "date": "2026-12-05",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Path of Diablo Dim cellar T2 map runtrue on Fist of Heaven paladin in season 13",
+  "url": "https://www.youtube.com/watch?v=i1EtAOomLYI&t=197s",
+  "sample": false
+},
+
 
 
 
