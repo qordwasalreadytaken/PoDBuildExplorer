@@ -23,7 +23,7 @@ not actual submissions; remove them when adding real videos.
 Each entry requires a `title`, `class`, Path of Diablo `account`, `date` in
 `YYYY-MM-DD` format (the date added), a non-empty `tags` array, and a public
 HTTP(S) `url`. Valid classes are `Amazon`, `Assassin`, `Barbarian`, `Druid`,
-`Necromancer`, `Paladin`, `Sorceress`, and `Multiple / Other`. The optional
+`Necromancer`, `Paladin`, and `Sorceress`. The optional
 `character` links to the armory, `description` adds context, and `thumbnail`
 specifies an HTTP(S) image URL. YouTube thumbnails are automatically derived
 from supported video URLs when `thumbnail` is omitted; other videos without a
@@ -47,6 +47,14 @@ and tag filters apply together.
 Serve the directory over HTTP when previewing: browsers generally block loading
 the JSON when `videos.html` is opened directly as a `file://` URL. The page
 reports load and data-format errors instead of showing an empty archive.
+
+Use `video-entry-helper.html` to generate an entry to copy into `videos.json`.
+Serve it over HTTP to load existing tags from the JSON; if tags cannot be
+loaded, they can still be entered manually. The helper does not modify the
+file. Its output includes a trailing comma for pasting before an existing
+entry; when adding at the end, add a comma after the preceding entry and remove
+the trailing comma. It generates non-sample entries; edit `sample` manually in
+the JSON when needed.
 
 ## Generate the pages
 

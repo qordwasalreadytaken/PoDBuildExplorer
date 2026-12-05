@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video JSON helper</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font: 14px/1.3 sans-serif; max-width: 1400px; margin: 12px auto; padding: 0 16px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    p { margin: 4px 0 8px; }
+    .layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); gap: 16px; align-items: start; }
+    .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px; }
+    .full { grid-column: 1 / -1; }
+    label.field { display: block; }
+    .field input, .field textarea { display: block; width: 100%; font: inherit; padding: 3px; }
+    fieldset { min-width: 0; margin: 0; padding: 4px 8px 6px; }
+    fieldset label:not(.field) { display: inline-block; margin: 1px 9px 1px 0; }
+    button { font: inherit; padding: 4px 10px; }
+    .output-panel { display: grid; gap: 6px; }
+    #output { width: 100%; min-height: 340px; resize: vertical; font: 13px/1.4 monospace; }
+    #tagStatus, #message { color: #a00000; }
+    #tagStatus:empty, #message:empty { display: none; }
+    @media (max-width: 700px) { .layout { grid-template-columns: 1fr; } #output { min-height: 200px; } }
+    @media (max-width: 400px) { .fields { grid-template-columns: 1fr; } .full { grid-column: auto; } }
+  </style>
+  <script src="js/video-entry-helper.js" defer></script>
+</head>
+<body>
+  <h1>Video JSON helper</h1>
+  <div class="layout">
+  <form id="videoForm" class="fields">
+    <label class="field">Title (required)
+      <input id="title" required>
+    </label>
+    <label class="field">Video URL (required)
+      <input id="url" type="url" required placeholder="https://...">
+    </label>
+    <fieldset class="full">
+      <legend>Class (required)</legend>
+      <label><input type="radio" name="class" value="Amazon" required> Amazon</label>
+      <label><input type="radio" name="class" value="Assassin"> Assassin</label>
+      <label><input type="radio" name="class" value="Barbarian"> Barbarian</label>
+      <label><input type="radio" name="class" value="Druid"> Druid</label>
+      <label><input type="radio" name="class" value="Necromancer"> Necromancer</label>
+      <label><input type="radio" name="class" value="Paladin"> Paladin</label>
+      <label><input type="radio" name="class" value="Sorceress"> Sorceress</label>
+    </fieldset>
+    <label class="field">Account (required)
+      <input id="account" required>
+    </label>
+    <label class="field">Character (optional)
+      <input id="character">
+    </label>
+    <label class="field">Date added (required)
+      <input id="date" type="date" required>
+    </label>
+    <fieldset class="full">
+      <legend>Tags (select at least one)</legend>
+      <div id="tags">Loading existing tags...</div>
+      <p id="tagStatus" role="status"></p>
+      <label class="field">New tags (optional, one per line)
+        <textarea id="newTags" rows="2"></textarea>
+      </label>
+    </fieldset>
+    <label class="field">Description (optional)
+      <textarea id="description" rows="3"></textarea>
+    </label>
+    <label class="field">Thumbnail URL (optional)
+      <input id="thumbnail" type="url" placeholder="https://...">
+    </label>
+    <div class="full"><button type="submit">Generate JSON</button> <span id="message" role="alert"></span></div>
+  </form>
+  <div class="output-panel">
+    <label for="output">Copy this entry into the <code>videos.json</code> array:</label>
+    <textarea id="output" rows="14" readonly></textarea>
+  </div>
+  </div>
+</body>
+</html>

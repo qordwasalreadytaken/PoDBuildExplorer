@@ -6,7 +6,7 @@
     "account": "ExampleCreator",
     "character": "LightningFury",
     "date": "2026-11-07",
-    "tags": ["Mapping", "Build Guide", "Post Season 13"],
+    "tags": ["Mapping", "Build Guide", "Season 13"],
     "description": "A look at a fast Javazon setup clearing high-tier maps.",
     "url": "https://www.youtube.com/"
   },
@@ -16,7 +16,7 @@
     "account": "ExampleCreator",
     "character": "LightningFury",
     "date": "2026-11-07",
-    "tags": ["Mapping", "Build Guide", "Post Season 13"],
+    "tags": ["Mapping", "Build Guide", "Season 13"],
     "description": "A look at a fast Javazon setup clearing high-tier maps.",
     "url": "",
     "sample": true
@@ -162,12 +162,40 @@
     "url": "",
     "sample": true
   },
+{
+  "title": "Hammerdin",
+  "class": "Paladin",
+  "account": "Cripler",
+  "character": "Leeroy-Jenkins",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Showcase of the Hamerdin in Path of Diablo , season 13 .",
+  "url": "https://www.youtube.com/watch?v=eZwWBbcYyd8",
+  "sample": false
+},
 
 
 
 
-
-
+{
+  "title": "5-Seconds of Dangoon",
+  "class": "Sorceress",
+  "account": "Qord",
+  "character": "Sorcsallsuck",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "PTR",
+    "Season 12"
+  ],
+  "description": "That proc though!!",
+  "url": "https://www.twitch.tv/actuallyiamqord/clip/EnchantingFamousIcecreamDxCat-HkVGRDjDZT6zoBxe?range=all",
+  "sample": false
+},
   {
     "title": "Blizzard Sorc — DClone Strategy",
     "class": "Sorceress",

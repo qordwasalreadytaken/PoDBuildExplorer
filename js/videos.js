@@ -1,6 +1,15 @@
 "use strict";
 
 const classOrder = ["Amazon", "Assassin", "Barbarian", "Druid", "Necromancer", "Paladin", "Sorceress"];
+const classIcons = {
+  Amazon: "cama.png",
+  Assassin: "casn.png",
+  Barbarian: "cbar.png",
+  Druid: "cdru.png",
+  Necromancer: "cnec.png",
+  Paladin: "cpal.png",
+  Sorceress: "csor.png"
+};
 const selectedClasses = new Set();
 const selectedTags = new Set();
 const sections = document.getElementById("videoSections");
@@ -148,7 +157,12 @@ function render() {
     const section = element("section");
     const heading = element("h2", "section-break");
     const label = element("span", "", className + " ");
+    const icon = element("img", "class-icon");
+    icon.src = `images/${classIcons[className]}`;
+    icon.alt = "";
+    label.append(" ");
     label.appendChild(element("small", "", `(${items.length})`));
+    label.appendChild(icon);
     heading.appendChild(label);
     section.appendChild(heading);
     const grid = element("div", "video-grid");
