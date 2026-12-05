@@ -37,85 +37,105 @@
 
 
 
-
-  {
-    "title": "Wake of Fire Assassin — Map Clear Showcase",
-    "class": "Assassin",
-    "account": "ShadowStep",
-    "character": "WakeOfFire",
-    "date": "2026-11-06",
-    "tags": ["Mapping", "General Gameplay"],
-    "description": "Fire traps in action across a variety of map layouts.",
-    "url": "",
-    "sample": true
-  },
-  {
-    "title": "Uber Tristram on a Kicksin",
-    "class": "Assassin",
-    "account": "ExampleCreator",
-    "character": "Kicksin",
-    "date": "2026-10-29",
-    "tags": ["Ubers", "Build Guide"],
-    "description": "Gear choices and a complete Uber encounter.",
-    "url": "",
-    "sample": true
-  },
+{
+  "title": "Path Of Diablo Dangoon Bladesin",
+  "class": "Assassin",
+  "account": "Cripler",
+  "character": "Criptalya",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Showcase of the Blade Assasin proccing Discharge From Dangoon .",
+  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlhttps://www.youtube.com/watch?v=7bmGmfZb2dU&t=176synuYYNws6vnFUQ58uh7&index=3",
+  "sample": false
+},
 
 
 
 
 
 
-  {
-    "title": "Whirlwind Barbarian T3 Map Run",
-    "class": "Barbarian",
-    "account": "SpinToWin",
-    "character": "Whirlwind",
-    "date": "2026-11-05",
-    "tags": ["Mapping", "General Gameplay"],
-    "description": "A full map run with the gear shown at the end.",
-    "url": "",
-    "sample": true
-  },
-  {
-    "title": "Barbarian Leveling — Fresh Start to Hell",
-    "class": "Barbarian",
-    "account": "OldSchoolPoD",
-    "character": "FreshStart",
-    "date": "2026-10-25",
-    "tags": ["Leveling", "Build Guide"],
-    "description": "Route, skills, and early gear recommendations.",
-    "url": "",
-    "sample": true
-  },
+{
+  "title": "Hardcore Whirlwind Barb Diaclone fight",
+  "class": "Barbarian",
+  "account": "Cripler",
+  "character": "Fatninja",
+  "date": "2026-12-05",
+  "tags": [
+    "DClone",
+    "Season 13",
+    "HC"
+  ],
+  "description": "Diaclone fight on my Whirlwind Barbarian on Hardcore .",
+  "url": "https://www.youtube.com/watch?v=gR8qWQbIDkw",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Leap barbarian",
+  "class": "Barbarian",
+  "account": "Cripler",
+  "character": "Agonar",
+  "date": "2026-12-05",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Path of Diablo , T3 Ruined Citadel maprun on Leap barbarian",
+  "url": "https://www.youtube.com/watch?v=L06jWdFZvbg&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=6",
+  "sample": false
+},
 
 
 
 
 
 
-  {
-    "title": "Fireclaw Druid vs. Uber Bosses",
-    "class": "Druid",
-    "account": "OakSage",
-    "character": "Fireclaw",
-    "date": "2026-11-07",
-    "tags": ["Ubers", "Build Guide"],
-    "description": "A practical look at the setup and the fights.",
-    "url": "",
-    "sample": true
-  },
-  {
-    "title": "T3 Mapping with Wind Druid",
-    "class": "Druid",
-    "account": "OakSage",
-    "character": "WindDruid",
-    "date": "2026-10-31",
-    "tags": ["Mapping", "General Gameplay"],
-    "description": "Wind skills clearing a full map.",
-    "url": "",
-    "sample": true
-  },
+{
+  "title": "Fury wolf destroying Diabloclone POD",
+  "class": "Druid",
+  "account": "Cripler",
+  "character": "Criplycan",
+  "date": "2026-12-05",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "description": "Path of diablo fury wolf destroying the uber diablo fight",
+  "url": "https://www.youtube.com/watch?v=kL1yzFJs7lk",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Avatar Druid",
+  "class": "Druid",
+  "account": "Cripler",
+  "character": "Gonryu",
+  "date": "2026-12-05",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Showcase of an Avatar Druid running T3 desert map",
+  "url": "https://www.youtube.com/watch?v=INI5gMRVoGw&t=808s",
+  "sample": false
+},
+{
+  "title": "Path of Diablo fury/feral druid Uber trist",
+  "class": "Druid",
+  "account": "Cripler",
+  "character": "criplycan",
+  "date": "2026-12-05",
+  "tags": [
+    "Season 13",
+    "Ubers"
+  ],
+  "description": "Solo kill of uber Tristram in path of diablo , on phys wolf fury/feral rage",
+  "url": "https://www.youtube.com/watch?v=gG_gkoGXzqM&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=11",
+  "sample": false
+},
+
 
 
 
@@ -151,17 +171,36 @@
 
 
 
-  {
-    "title": "FoH Paladin Mapping Showcase",
-    "class": "Paladin",
-    "account": "HolyBolt",
-    "character": "FistOfHeavens",
-    "date": "2026-11-04",
-    "tags": ["Mapping", "General Gameplay"],
-    "description": "Fast clears and a quick gear breakdown.",
-    "url": "",
-    "sample": true
-  },
+{
+  "title": "Path Of Diablo S13 Procadin",
+  "class": "Paladin",
+  "account": "Cripler",
+  "character": "Criphael",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Showcase of my Procadin zeal paladin ,  Its a verry cool build that imo fixes issues both hamerdin ( life/mana sustain)    and zealots ( AoE / phys immunes )  struggle with",
+  "url": "https://www.youtube.com/watch?v=aNt1hZdAfRs",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Holy freeze Bear Paladin",
+  "class": "Paladin",
+  "account": "Cripler",
+  "character": "Beartic",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "showcase of my final version of the freeze bearpala i made .",
+  "url": "https://www.youtube.com/watch?v=zoOrydWSpv0&t=185s",
+  "sample": false
+},
 {
   "title": "Hammerdin",
   "class": "Paladin",
@@ -180,7 +219,49 @@
 
 
 
-
+{
+  "title": "Path of Diablo Ball lightning sorc",
+  "class": "Sorceress",
+  "account": "Cripler",
+  "character": "Criplyna",
+  "date": "2026-12-05",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Path of Diablo T3 Frigit map 800 + dens on ball lightning sorceress .",
+  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=3",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Bowsorc Proc/enflame",
+  "class": "Sorceress",
+  "account": "Cripler",
+  "character": "Criplya",
+  "date": "2026-12-05",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Showcase of my bowsorc build on Path of Diablo Season 13.",
+  "url": "https://www.youtube.com/watch?v=f0IX-A3L-mk&t=133s",
+  "sample": false
+},
+{
+  "title": "Path of Diablo Freeze pulse sorc",
+  "class": "Sorceress",
+  "account": "Cripler",
+  "character": "Criplana",
+  "date": "2026-12-05",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Path of Diablo season 13 , Burnt Forrest run on Freeze Pulse /hydra sorc",
+  "url": "https://www.youtube.com/watch?v=DnKkHEwn764&t=138s",
+  "sample": false
+},
 {
   "title": "5-Seconds of Dangoon",
   "class": "Sorceress",
@@ -195,16 +276,5 @@
   "description": "That proc though!!",
   "url": "https://www.twitch.tv/actuallyiamqord/clip/EnchantingFamousIcecreamDxCat-HkVGRDjDZT6zoBxe?range=all",
   "sample": false
-},
-  {
-    "title": "Blizzard Sorc — DClone Strategy",
-    "class": "Sorceress",
-    "account": "ColdSnap",
-    "character": "Blizzard",
-    "date": "2026-10-30",
-    "tags": ["DClone", "General Gameplay"],
-    "description": "Positioning, skill rotation, and fight footage.",
-    "url": "",
-    "sample": true
-  }
+}
 ]
