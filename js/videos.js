@@ -77,7 +77,7 @@ function makeCard(video) {
   const thumb = video.url ? link(video.url, undefined, "thumbnail") : element("div", "thumbnail");
   if (video.url) thumb.setAttribute("aria-label", `Watch ${video.title} (opens in a new tab)`);
   const imageUrl = thumbnailUrl(video);
-  const fallback = element("span", "thumbnail-placeholder", video.sample ? "Example video" : "Community video");
+  const fallback = element("span", "thumbnail-placeholder", video.sample ? `Placeholder sample video, we need real ${video.class} content!!` : "Community video");
   thumb.appendChild(fallback);
   if (imageUrl) {
     const image = element("img");
