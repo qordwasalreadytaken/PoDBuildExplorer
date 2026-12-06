@@ -1,0 +1,24 @@
+.build-stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.build-stats > div { flex: 1 1 160px; padding: 12px 15px; border: 1px solid #54493a; background: linear-gradient(#24221e, #151411); box-shadow: inset 0 0 12px #000; }
+.build-stats strong { display: block; color: #dfc185; font-size: 25px; }
+.build-stats span { color: #a39b8e; font-size: 14px; }
+.anchor-icon { width: 16px; height: 16px; vertical-align: middle; opacity: .7; }
+.anchor-link:hover .anchor-icon { opacity: 1; }
+.collapsible { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%; margin-top: 8px; padding: 10px 12px; text-align: left; color: #eee2ce; border: 1px solid #54493a; background: linear-gradient(#24221e, #151411); box-shadow: inset 0 0 12px #000; }
+.collapsible:hover, .collapsible.active { border-color: #9d7c47; }
+.collapsible .icon-small { width: 30px; height: 30px; object-fit: contain; }
+.build-count { color: #a39b8e; font-size: 15px; }
+.content { padding: 12px; border: 1px solid #54493a; border-top: 0; background: #151411; scroll-margin-top: 50px; }
+.build-details { margin: 0 0 14px; color: #b8afa0; }
+.character-info { display: flex; align-items: center; gap: 12px; padding: 7px 0; border-top: 1px solid #403a30; }
+.character-link { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.hover-trigger { flex: 0 0 100px; height: 35px; border: 0; background: url('../icons/Armoury.png') center / contain no-repeat; }
+.hidden { display: none !important; }
+.popup { display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(600px, 90vw); height: min(500px, 80vh); padding: 10px; z-index: 1000; background: #232323; border: 1px solid #54493a; box-shadow: 0 0 10px #000; }
+.popup.active { display: block !important; }
+.popup iframe { width: 100%; height: 100%; border: 0; }
+@media (max-width: 700px) {
+  .character-info { flex-wrap: wrap; gap: 4px 10px; }
+  .character-link { flex-basis: 100%; }
+  .hover-trigger { margin-left: auto; }
+}

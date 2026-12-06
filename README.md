@@ -12,6 +12,7 @@ This package contains the build classifier, JSON build definitions, the static p
 - `sc_ladder.json`: softcore source data
 - `hc_ladder.json`: hardcore source data
 - `css/`, `icons/`, `js/`: static assets used by the generated page
+- `images/`: shared borders and class artwork used by the builds and videos pages
 - `BUILD_CLASSIFICATION_FRAMEWORK.md`: design notes for the rule system
 
 ## Community videos
@@ -78,6 +79,11 @@ That writes:
 
 - `Builds.html`
 - `hcBuilds.html`
+
+The generated builds pages share the videos page's visual assets and
+`css/videos.css`, with build-specific styles in `css/builds.css`. Keep these
+stylesheets and the `images/`, `icons/`, `js/`, and `armory/` directories
+alongside the generated pages when publishing them.
 
 ## How build matching works
 

@@ -40,6 +40,16 @@ CLASS_ORDER = [
     "Sorceress",
 ]
 
+CLASS_ICONS = {
+    "Amazon": "cama.png",
+    "Assassin": "casn.png",
+    "Barbarian": "cbar.png",
+    "Druid": "cdru.png",
+    "Necromancer": "cnec.png",
+    "Paladin": "cpal.png",
+    "Sorceress": "csor.png",
+}
+
 POPUP_SLOT_ORDER = {
     "helm": 0,
     "helmet": 0,
@@ -72,6 +82,7 @@ def _builds_page_javascript() -> str:
             const expand = content.style.display === 'none' || content.style.display === '';
 
             content.style.display = expand ? 'block' : 'none';
+            this.setAttribute('aria-expanded', String(expand));
             if (openIcon && closeIcon) {
                 openIcon.classList.toggle('hidden', !expand);
                 closeIcon.classList.toggle('hidden', expand);
@@ -102,6 +113,7 @@ def _builds_page_javascript() -> str:
             if (!button || !button.classList.contains('collapsible')) return;
 
             button.classList.add('active');
+            button.setAttribute('aria-expanded', 'true');
             content.style.display = 'block';
 
             const openIcon = button.querySelector('img.open-icon');
@@ -282,45 +294,49 @@ class BuildsHTMLGenerator:
             for section in summary_data.get("class_sections", [])
         )
         overview_html = f"""
-        <h1>PoD Season 13 Build Explorer Beta</h1>
+        <div class="intro">
+        <div>
         <h2>{mode_title} Build Matches</h2>
         <p>
-            Inspired by the <a href="https://trends.pathofdiablo.com/">Trends reporting site</a>, this is an attempt to better show actual character builds in use as opposed to displaying statistics around skill and item usage.</br>
-            Some builds have a lot of grey area with some guess work, so characters can match multiple builds, but are only counted in the most popular matching build for the summary statistics.</br>
-            Character data sourced from end of ladder season 13 snapshot so charm analysis is not included.
+            Inspired by the <a href="https://trends.pathofdiablo.com/">Trends reporting site</a>, this is an attempt to better show actual character builds in use as opposed to displaying statistics around skill and item usage.<br>
+            Some builds have a lot of grey area with some guess work, so characters can match multiple builds.<br>
+            Character data sourced from post season 13 snapshot.
         </p>
-        <div class="fun-facts-row">
-            <div class="fun-facts-column">
-                <h3>Total Characters Checked: {summary_data.get('total_characters', 0):,}</h3>
-            </div>
-            <div class="fun-facts-column">
-                <h3>Total Build Matches: {summary_data.get('total_build_matches', 0):,}</h3>
-            </div>
-            <div class="fun-facts-column">
-                <h3>Unmatched Characters: {len(summary_data.get('unmatched_characters', [])):,}</h3>
-            </div>
+        </div>
+        </div>
+        <div class="build-stats">
+            <div><strong>{summary_data.get('total_characters', 0):,}</strong><span>Characters checked</span></div>
+            <div><strong>{summary_data.get('total_build_matches', 0):,}</strong><span>Build matches</span></div>
+            <div><strong>{len(summary_data.get('unmatched_characters', [])):,}</strong><span>Unmatched characters</span></div>
         </div>
         """
 
-        return f"""
+        html = f"""
         <!DOCTYPE html>
         <html lang="en">
         <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>PoD Build Explorer</title>
+            <title>Path of Diablo - {mode_title} Build Explorer</title>
             <link rel="shortcut icon" type="image/x-icon" href="icons/pod.ico">
-            <link rel="stylesheet" type="text/css" href="./css/test-css.css">
+            <link rel="stylesheet" href="css/videos.css">
+            <link rel="stylesheet" href="css/builds.css">
         </head>
-        <body class="special-background">
-            <div class="is-clipped">
-                <div class="main page-intro">
+        <body>
+            <div class="page">
+                <header class="masthead">
+                    <img class="logo" src="icons/pod-logo.png" alt="Path of Diablo">
+                    <div class="title-panel">
+                        <p class="eyebrow">Season 13 &middot; {mode_title}</p>
+                        <h1>Path of Diablo Build Explorer</h1>
+                        <p>Discover the builds used by the community.</p>
+                    </div>
+                </header>
+                <div class="between-section" aria-hidden="true"></div>
+                <main class="main">
                     {overview_html}
-                    <hr>
                     {content_html}
-                </div>
-
-                <div class="footer">
+                <footer>
                     <p>
                         "Builds" are defined by sets of rules in json files that live here:
                         <a href="https://github.com/qordwasalreadytaken/PoDBuildExplorer/tree/main/scripts/modules/build_definitions" target="_blank">Build Definitions</a>.<br>
@@ -331,7 +347,8 @@ class BuildsHTMLGenerator:
                         or reach out to Qord with feedback.
                     </p>
                     <p>Page created at {escape(timestamp)}</p>
-                </div>
+                </footer>
+                </main>
             </div>
 
             <script src="js/armory-popup.js"></script>
@@ -339,6 +356,7 @@ class BuildsHTMLGenerator:
         </body>
         </html>
         """
+        return "\n".join(line.rstrip() for line in html.splitlines()) + "\n"
 
     @staticmethod
     def _generate_class_section(section: Dict[str, Any]) -> str:
@@ -354,21 +372,25 @@ class BuildsHTMLGenerator:
             unmatched_characters,
         )
         definition_labels = "\n".join(section.get("definition_labels", []))
+        icon = CLASS_ICONS.get(section["class_name"])
+        icon_html = f'<img class="class-icon" src="images/{icon}" alt="">' if icon else ""
 
         return f"""
-        <h2 id="builds-{class_slug}">
+        <section>
+        <h2 class="section-break" id="builds-{class_slug}"><span>
             {escape(section['class_name'])}
+            {icon_html}
             <a href="#builds-{class_slug}" class="anchor-link">
-                <img src="icons/anchor.png" alt="🔗" class="anchor-icon">
+                <img src="icons/anchor.png" alt="Link to {escape(section['class_name'])}" class="anchor-icon">
             </a>
-        </h2>
+        </span></h2>
         <p>
             {section['matched_characters']:,} of {section['total_characters']:,} characters matched a defined build.
             <span title="{escape(definition_labels)}" style="cursor: help; text-decoration: underline dotted;">{section['definition_count']} build definitions</span> currently exist for this class.
         </p>
         {builds_html}
         {unmatched_html}
-        <hr>
+        </section>
         """
 
     @staticmethod
@@ -383,7 +405,7 @@ class BuildsHTMLGenerator:
                     </a>
                 </div>
                 <div>Level {character['level']} {escape(class_name)} - {character['confidence']} confidence ({character['score']:.3f})</div>
-                <div class="hover-trigger" data-character-name="{escape(character['name'])}"></div>
+                <button type="button" class="hover-trigger" data-character-name="{escape(character['name'])}" aria-label="Show armory for {escape(character['name'])}"></button>
             </div>
             <div class="character">
                 <div class="popup hidden"></div>
@@ -397,14 +419,14 @@ class BuildsHTMLGenerator:
         low_count = build.get("confidence_counts", {}).get("low", 0)
 
         return f"""
-        <button type="button" class="collapsible" id="{build_slug}">
-            <img src="icons/open.png" alt="Open" class="icon-small open-icon hidden">
-            <img src="icons/closed.png" alt="Close" class="icon-small close-icon">
+        <button type="button" class="collapsible" id="{build_slug}" aria-expanded="false">
+            <img src="icons/open.png" alt="" class="icon-small open-icon hidden">
+            <img src="icons/closed.png" alt="" class="icon-small close-icon">
             <strong>#{index} - {escape(build['label'])}</strong>
-            <span style="margin-left: 10px; color: #ccc;">{build['count']} matches ({build['class_percentage']:.1f}% of class)</span>
+            <span class="build-count">{build['count']} matches ({build['class_percentage']:.1f}% of class)</span>
         </button>
         <div class="content" style="display: none;">
-            <div style="margin: 8px 0 14px 0; color: #ccc;">
+            <div class="build-details">
                 <div><strong>Family:</strong> {escape(build['family'])}</div>
                 <div><strong>Average score:</strong> {build['average_score']:.3f}</div>
                 <div><strong>Confidence mix:</strong> high {high_count}, medium {medium_count}, low {low_count}</div>
@@ -427,7 +449,7 @@ class BuildsHTMLGenerator:
                     </a>
                 </div>
                 <div>Level {character['level']} {escape(character['class_name'])} - no build match</div>
-                <div class="hover-trigger" data-character-name="{escape(character['name'])}"></div>
+                <button type="button" class="hover-trigger" data-character-name="{escape(character['name'])}" aria-label="Show armory for {escape(character['name'])}"></button>
             </div>
             <div class="character">
                 <div class="popup hidden"></div>
@@ -439,14 +461,14 @@ class BuildsHTMLGenerator:
         class_slug = _slugify(class_name)
 
         return f"""
-        <button type="button" class="collapsible" id="unmatched-{class_slug}-characters">
-            <img src="icons/open.png" alt="Open" class="icon-small open-icon hidden">
-            <img src="icons/closed.png" alt="Close" class="icon-small close-icon">
+        <button type="button" class="collapsible" id="unmatched-{class_slug}-characters" aria-expanded="false">
+            <img src="icons/open.png" alt="" class="icon-small open-icon hidden">
+            <img src="icons/closed.png" alt="" class="icon-small close-icon">
             <strong>Unmatched {escape(class_name)} Characters</strong>
-            <span style="margin-left: 10px; color: #ccc;">{len(unmatched_characters):,} characters with no build match</span>
+            <span class="build-count">{len(unmatched_characters):,} characters with no build match</span>
         </button>
         <div class="content" style="display: none;">
-            <div style="margin: 8px 0 14px 0; color: #ccc;">
+            <div class="build-details">
                 <div><strong>Sort:</strong> highest level, then name</div>
             </div>
             {character_rows}
