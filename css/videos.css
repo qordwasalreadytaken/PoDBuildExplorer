@@ -60,7 +60,6 @@ button.tag:hover, button.tag.active { color: #f1d49b; border-color: #b08c4b; bac
 .tags .tag { padding: 2px 7px; font-size: 13px; }
 .description { margin: 12px 0 0; color: #b8afa0; font-size: 15px; overflow-wrap: anywhere; }
 .card-foot { margin-top: 12px; padding-top: 9px; border-top: 1px solid #4b4032; font-size: 14px; }
-.sample-label { color: #d0a76b; }
 footer { margin-top: 45px; border-top: 1px solid #403a30; padding-top: 14px; color: #80796d; font-size: 14px; }
 @media (max-width: 950px) { .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 700px) {

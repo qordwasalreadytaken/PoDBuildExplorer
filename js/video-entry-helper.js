@@ -108,7 +108,6 @@ form.addEventListener("submit", event => {
   if (description) video.description = description;
   video.url = url;
   if (thumbnail) video.thumbnail = thumbnail;
-  video.sample = false;
   output.value = `${JSON.stringify(video, null, 2)},`;
   output.select();
 });

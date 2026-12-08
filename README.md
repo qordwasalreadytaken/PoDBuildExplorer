@@ -18,8 +18,12 @@ This package contains the build classifier, JSON build definitions, the static p
 ## Community videos
 
 `videos.html` loads its archive from `videos.json`. Review video submissions received
-by DM, then add or edit entries in that file. The existing entries are examples,
-not actual submissions; remove them when adding real videos.
+by DM, then add or edit entries in that file.
+
+To hide an account's videos without deleting them from the JSON, add its account
+name to `hiddenAccounts` near the top of `js/videos.js`. Matching ignores case
+and surrounding whitespace. Remove the name from the list to show its videos again.
+Hidden videos do not contribute to page counts, search results, or tag filters.
 
 Each entry requires a `title`, `class`, Path of Diablo `account`, `date` in
 `YYYY-MM-DD` format (the date added), a non-empty `tags` array, and a public
@@ -55,8 +59,7 @@ Serve it over HTTP to load existing tags from the JSON; if tags cannot be
 loaded, they can still be entered manually. The helper does not modify the
 file. Its output includes a trailing comma for pasting before an existing
 entry; when adding at the end, add a comma after the preceding entry and remove
-the trailing comma. It generates non-sample entries; edit `sample` manually in
-the JSON when needed.
+the trailing comma.
 
 ## Generate the pages
 

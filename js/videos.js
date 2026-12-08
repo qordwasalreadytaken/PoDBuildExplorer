@@ -1,6 +1,7 @@
 "use strict";
 
 const classOrder = ["Amazon", "Assassin", "Barbarian", "Druid", "Necromancer", "Paladin", "Sorceress"];
+const hiddenAccounts = new Set(["qles", "sethy", "zardoz"]);
 const classIcons = {
   Amazon: "cama.png",
   Assassin: "casn.png",
@@ -35,8 +36,7 @@ function validateVideo(video, index) {
   if (typeof video.date !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(video.date) ||
       Number.isNaN(Date.parse(video.date)) || new Date(video.date).toISOString().slice(0, 10) !== video.date) fail("date must be a valid YYYY-MM-DD date");
   if (!Array.isArray(video.tags) || !video.tags.length || video.tags.some(tag => typeof tag !== "string" || !tag.trim())) fail("at least one non-empty tag is required");
-  if (video.sample !== undefined && typeof video.sample !== "boolean") fail("sample must be true or false");
-  if (!(video.sample && video.url === "") && (typeof video.url !== "string" || !isHttpUrl(video.url))) fail("url must be an HTTP(S) URL");
+  if (typeof video.url !== "string" || !isHttpUrl(video.url)) fail("url must be an HTTP(S) URL");
   for (const field of ["character", "description"]) {
     if (video[field] !== undefined && typeof video[field] !== "string") fail(`${field} must be a string`);
   }
@@ -60,7 +60,6 @@ function link(url, text, className) {
 
 function thumbnailUrl(video) {
   if (video.thumbnail) return video.thumbnail;
-  if (!video.url) return "";
   const url = new URL(video.url);
   const host = url.hostname.toLowerCase();
   let id = "";
@@ -73,7 +72,6 @@ function thumbnailUrl(video) {
 }
 
 function thumbnailPlaceholder(video) {
-  if (video.sample) return `Placeholder sample video, we need real ${video.class} content!!`;
   const host = new URL(video.url).hostname.toLowerCase();
   if (host === "reddit.com" || host.endsWith(".reddit.com") || host === "redd.it") return "Reddit Post";
   if (host === "twitch.tv" || host.endsWith(".twitch.tv")) return "Twitch Video";
@@ -82,8 +80,8 @@ function thumbnailPlaceholder(video) {
 
 function makeCard(video) {
   const card = element("article", "video-card");
-  const thumb = video.url ? link(video.url, undefined, "thumbnail") : element("div", "thumbnail");
-  if (video.url) thumb.setAttribute("aria-label", `Watch ${video.title} (opens in a new tab)`);
+  const thumb = link(video.url, undefined, "thumbnail");
+  thumb.setAttribute("aria-label", `Watch ${video.title} (opens in a new tab)`);
   const imageUrl = thumbnailUrl(video);
   const fallback = element("span", "thumbnail-placeholder", thumbnailPlaceholder(video));
   thumb.appendChild(fallback);
@@ -95,22 +93,19 @@ function makeCard(video) {
     image.src = imageUrl;
     thumb.appendChild(image);
   }
-  if (video.url) thumb.appendChild(element("span", "play", "▶"));
+  thumb.appendChild(element("span", "play", "▶"));
   card.appendChild(thumb);
 
   const body = element("div", "card-body");
   const title = element("h4");
-  if (video.url) title.appendChild(link(video.url, video.title));
-  else title.textContent = video.title;
+  title.appendChild(link(video.url, video.title));
   body.appendChild(title);
   const meta = element("p", "meta", "By ");
-  if (video.sample) meta.append(video.account);
-  else meta.appendChild(link(`https://beta.pathofdiablo.com/account/${encodeURIComponent(video.account)}`, video.account));
+  meta.appendChild(link(`https://beta.pathofdiablo.com/account/${encodeURIComponent(video.account)}`, video.account));
   meta.append(` · ${new Date(`${video.date}T00:00:00Z`).toLocaleDateString("en-US", {year: "numeric", month: "short", day: "numeric", timeZone: "UTC"})}`);
   if (video.character) {
     meta.append(" · ");
-    if (video.sample) meta.append(video.character);
-    else meta.appendChild(link(`https://beta.pathofdiablo.com/armory/?name=${encodeURIComponent(video.character)}`, video.character));
+    meta.appendChild(link(`https://beta.pathofdiablo.com/armory/?name=${encodeURIComponent(video.character)}`, video.character));
   }
   body.appendChild(meta);
   const tags = element("div", "tags");
@@ -118,8 +113,7 @@ function makeCard(video) {
   body.appendChild(tags);
   if (video.description) body.appendChild(element("p", "description", video.description));
   const foot = element("div", "card-foot");
-  if (video.sample) foot.appendChild(element("span", "sample-label", "Example entry — replace with a real video"));
-  else foot.appendChild(link(video.url, "Watch video ↗"));
+  foot.appendChild(link(video.url, "Watch video ↗"));
   body.appendChild(foot);
   card.appendChild(body);
   return card;
@@ -189,7 +183,7 @@ async function loadVideos() {
     const data = await response.json();
     if (!Array.isArray(data)) throw new Error("Expected an array of videos");
     data.forEach(validateVideo);
-    videos = data;
+    videos = data.filter(video => !hiddenAccounts.has(video.account.trim().toLowerCase()));
     loaded = true;
     const tags = [...new Set(videos.flatMap(video => video.tags))].sort((a, b) => a.localeCompare(b));
     renderFilters("classFilters", classOrder, selectedClasses, "All classes");

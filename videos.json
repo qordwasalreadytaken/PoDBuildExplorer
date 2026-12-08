@@ -11,8 +11,7 @@
     "Mapping"
   ],
   "description": "Molten strike Amazon on Icy Cavern map on hardcore .",
-  "url": "https://www.youtube.com/watch?v=H6mzfIbSuEY&t=203s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=H6mzfIbSuEY&t=203s"
 },
 {
   "title": "Multishot Bowazon Guide",
@@ -25,8 +24,7 @@
     "Mapping"
   ],
   "description": "Multishot build guide with secondary skill variations",
-  "url": "https://www.reddit.com/r/pathofdiablo/comments/1ye4koz/path_of_diablo_multishot_build_guide/",
-  "sample": false
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1ye4koz/path_of_diablo_multishot_build_guide/"
 },
 
 
@@ -45,10 +43,60 @@
     "Season 13"
   ],
   "description": "Showcase of the Blade Assasin proccing Discharge From Dangoon .",
-  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlhttps://www.youtube.com/watch?v=7bmGmfZb2dU&t=176synuYYNws6vnFUQ58uh7&index=3",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlhttps://www.youtube.com/watch?v=7bmGmfZb2dU&t=176synuYYNws6vnFUQ58uh7&index=3"
 },
-
+{
+  "title": "Widowmaker Bowsin",
+  "class": "Assassin",
+  "account": "qles",
+  "character": "Mahbuba",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Widowmaker running the new maps",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1s5cbto/new_beta_maps_run_by_widowmaker_bowsin/"
+},
+{
+  "title": "Dangoon's Fury Blade Sin (Rapid Discharge Proc Build)",
+  "class": "Assassin",
+  "account": "qles",
+  "character": "Tahine",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Very fun and surprisingly effective Blade Fury build",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1rmi4qg/preview_video_dangoons_fury_blade_sin_rapid/"
+},
+{
+  "title": "The KickAss KickAssassin ( Dragon Flight/Dtalon build )",
+  "class": "Assassin",
+  "account": "qles",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "The KickAss KickAssassin is a kicking Assassin that is built around Naj's Circlet and its 28% chance of cooldown reset after kill",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1tf3ygz/showcase_video_the_kickass_kickassassin_dragon/"
+},
+{
+  "title": "The Epilectric Gatling Assassin - Dangoon's Fury",
+  "class": "Assassin",
+  "account": "qles",
+  "character": "Tahine",
+  "date": "2026-12-08",
+  "tags": [
+    "General Gameplay",
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "This is the complete video of my current Dangoon's Sin",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1sazmu4/the_epilectric_gatling_assassin_dangoons_fury/"
+},
 
 
 
@@ -66,8 +114,7 @@
     "HC"
   ],
   "description": "Diaclone fight on my Whirlwind Barbarian on Hardcore .",
-  "url": "https://www.youtube.com/watch?v=gR8qWQbIDkw",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=gR8qWQbIDkw"
 },
 {
   "title": "Path of Diablo Leap barbarian",
@@ -80,8 +127,32 @@
     "Season 13"
   ],
   "description": "Path of Diablo , T3 Ruined Citadel maprun on Leap barbarian",
-  "url": "https://www.youtube.com/watch?v=L06jWdFZvbg&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=6",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=L06jWdFZvbg&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=6"
+},
+{
+  "title": "Whirling Axes - Diablo Clone Fight",
+  "class": "Barbarian",
+  "account": "sethy",
+  "date": "2026-12-08",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "description": "I made a video for all those who have been skeptical about whether WA Barb can complete the task of killing the D Clone, and for those who have been simply wondering if it's possible.",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1oi9q74/whirling_axes_diablo_clone_fight/"
+},
+{
+  "title": "Dangoon Leap Barb",
+  "class": "Barbarian",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Very fun and surprisingly effective Blade Fury build",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1rasqcf/dangoon_leap_barb/",
+  "thumbnail": "https://www.youtube.com/watch?v=87HGp4PP-S0"
 },
 
 
@@ -100,8 +171,7 @@
     "Season 13"
   ],
   "description": "Path of diablo fury wolf destroying the uber diablo fight",
-  "url": "https://www.youtube.com/watch?v=kL1yzFJs7lk",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=kL1yzFJs7lk"
 },
 {
   "title": "Path of Diablo Avatar Druid",
@@ -114,8 +184,7 @@
     "Season 13"
   ],
   "description": "Showcase of an Avatar Druid running T3 desert map",
-  "url": "https://www.youtube.com/watch?v=INI5gMRVoGw&t=808s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=INI5gMRVoGw&t=808s"
 },
 {
   "title": "Path of Diablo fury/feral druid Uber trist",
@@ -128,8 +197,7 @@
     "Ubers"
   ],
   "description": "Solo kill of uber Tristram in path of diablo , on phys wolf fury/feral rage",
-  "url": "https://www.youtube.com/watch?v=gG_gkoGXzqM&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=11",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=gG_gkoGXzqM&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=11"
 },
 
 {
@@ -143,10 +211,20 @@
     "Mapping"
   ],
   "description": "Temple map on hardcore fireclaw/fire elemental druid , using the earthshifter volcano procs",
-  "url": "https://www.youtube.com/watch?v=Aqv_wIb3gD0&t=220s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=Aqv_wIb3gD0&t=220s"
 },
-
+{
+  "title": "Druid - Flame Dasher (on steroids)",
+  "class": "Druid",
+  "account": "sethy",
+  "date": "2026-12-08",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "description": "Druid - Flame Dasher (on steroids) - Diablo Clone Fight",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1qb8n12/druid_flame_dasher_on_steroids_diablo_clone_fight/"
+},
 
 
 
@@ -162,8 +240,7 @@
     "Mapping"
   ],
   "description": "Skill/stat/gear overview + Map run on overgrown ruins On poison necromancer",
-  "url": "https://www.youtube.com/watch?v=_X243q4kTik",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=_X243q4kTik"
 },
 {
   "title": "Path of Diablo Corps explosion Necro",
@@ -176,10 +253,33 @@
     "Mapping"
   ],
   "description": "Season 13 Corps explotion necromancer skill/stats/gear overview + abyssal Furnace run",
-  "url": "https://www.youtube.com/watch?v=vD_GtTzrvV4",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=vD_GtTzrvV4"
 },
-
+{
+  "title": "Bone Spear Necro",
+  "class": "Necromancer",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Bone Spear necro was the one \"major\" necro build i still hadn't played this season, so i finally made one. I was hesitant, as i'd played it in the past and didn't find it very good, and the new map rosters are not favorable to magic damage builds. What i found is pretty much what i expected.",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1ppluvt/bone_spear_necro_videothoughts/",
+  "thumbnail": "https://www.youtube.com/watch?v=t-4RHZnL-kY"
+},
+{
+  "title": "Brand Crossbow Necro",
+  "class": "Necromancer",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Brand Crossbow Necro with Bonespear procs.",
+  "url": "https://www.youtube.com/watch?v=4-YS1O_yavw"
+},
 
 
 
@@ -197,8 +297,7 @@
     "Season 13"
   ],
   "description": "Showcase of my Procadin zeal paladin ,  Its a verry cool build that imo fixes issues both hamerdin ( life/mana sustain)    and zealots ( AoE / phys immunes )  struggle with",
-  "url": "https://www.youtube.com/watch?v=aNt1hZdAfRs",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=aNt1hZdAfRs"
 },
 {
   "title": "Path of Diablo Holy freeze Bear Paladin",
@@ -212,8 +311,7 @@
     "Season 13"
   ],
   "description": "showcase of my final version of the freeze bearpala i made .",
-  "url": "https://www.youtube.com/watch?v=zoOrydWSpv0&t=185s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=zoOrydWSpv0&t=185s"
 },
 {
   "title": "Hammerdin",
@@ -227,8 +325,7 @@
     "Season 13"
   ],
   "description": "Showcase of the Hamerdin in Path of Diablo , season 13 .",
-  "url": "https://www.youtube.com/watch?v=eZwWBbcYyd8",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=eZwWBbcYyd8"
 },
 {
   "title": "Path of Diablo season 13 FOH Pala",
@@ -241,10 +338,57 @@
     "Season 13"
   ],
   "description": "Path of Diablo Dim cellar T2 map runtrue on Fist of Heaven paladin in season 13",
-  "url": "https://www.youtube.com/watch?v=i1EtAOomLYI&t=197s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=i1EtAOomLYI&t=197s"
 },
-
+{
+  "title": "The Turtle (Sanctuary Paladin)",
+  "class": "Paladin",
+  "account": "qles",
+  "character": "Zeytuzater",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Do you like to play layed back, focusing on picking up drops instead of what's going on around you? Then this build might be just for you.",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1rnaqqr/slow_and_steady_wins_the_race_the_turtle/"
+},
+{
+  "title": "Smiter - Diablo Clone Fight",
+  "class": "Paladin",
+  "account": "sethy",
+  "date": "2026-12-08",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "description": "Defying the impossible!",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1q97tx6/paladin_smiter_diablo_clone_fight/"
+},
+{
+  "title": "Zealot - Diablo Clone Fight",
+  "class": "Paladin",
+  "account": "sethy",
+  "date": "2026-12-08",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1ppn213/paladin_zealot_diablo_clone_fight/"
+},
+{
+  "title": "Dragonscale Hydra Paladin",
+  "class": "Paladin",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "This is perhaps the most unusual build I've ever made and you watch and look at the gear, you'll see why.",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1pis6gk/dragonscale_hydra_paladin/",
+  "thumbnail": "https://www.youtube.com/watch?v=edo2o42Yetc"
+},
 
 
 
@@ -259,8 +403,7 @@
     "Season 13"
   ],
   "description": "Path of Diablo T3 Frigit map 800 + dens on ball lightning sorceress .",
-  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=3",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=1umUu_7Eyjk&list=PLZFertKICG8qOlynuYYNws6vnFUQ58uh7&index=3"
 },
 {
   "title": "Path of Diablo Bowsorc Proc/enflame",
@@ -274,8 +417,7 @@
     "Season 13"
   ],
   "description": "Showcase of my bowsorc build on Path of Diablo Season 13.",
-  "url": "https://www.youtube.com/watch?v=f0IX-A3L-mk&t=133s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=f0IX-A3L-mk&t=133s"
 },
 {
   "title": "Path of Diablo Freeze pulse sorc",
@@ -288,22 +430,59 @@
     "Season 13"
   ],
   "description": "Path of Diablo season 13 , Burnt Forrest run on Freeze Pulse /hydra sorc",
-  "url": "https://www.youtube.com/watch?v=DnKkHEwn764&t=138s",
-  "sample": false
+  "url": "https://www.youtube.com/watch?v=DnKkHEwn764&t=138s"
 },
+{
+  "title": "Inferno sorceress - Diablo Clone Fight",
+  "class": "Sorceress",
+  "account": "sethy",
+  "date": "2026-12-08",
+  "tags": [
+    "DClone",
+    "Season 13"
+  ],
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1od3b4p/inferno_sorceress_diablo_clone_fight_perfect/"
+},
+{
+  "title": "Dangoon Double Dream Charge Sorc",
+  "class": "Sorceress",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Some video of my Dangoon Double Dream Charge Sorc doing one of the new maps, Overgrown Ruins",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1q4bbr6/dangoon_double_dream_charge_sorc_videothoughtnew/",
+  "thumbnail": "https://www.youtube.com/watch?v=wkL166zFasY&t=8s"
+},
+{
+  "title": "Charged Bolt Sorceress",
+  "class": "Sorceress",
+  "account": "zardoz",
+  "date": "2026-12-08",
+  "tags": [
+    "Mapping",
+    "Season 13"
+  ],
+  "description": "Here's a video of my charged bolt sorc! The build plays pretty well and has flexible gearing, since you don't need to max out its damage.",
+  "url": "https://www.reddit.com/r/pathofdiablo/comments/1pqa33x/charged_bolt_sorceress_videothoughts/",
+  "thumbnail": "https://www.youtube.com/watch?v=TwwxNCxsqRE"
+},
+
 {
   "title": "5-Seconds of Dangoon",
   "class": "Sorceress",
   "account": "Qord",
   "character": "Sorcsallsuck",
-  "date": "2026-12-05",
+  "date": "2025-12-05",
   "tags": [
     "General Gameplay",
     "PTR",
     "Season 12"
   ],
   "description": "That proc though!!",
-  "url": "https://www.twitch.tv/actuallyiamqord/clip/EnchantingFamousIcecreamDxCat-HkVGRDjDZT6zoBxe?range=all",
-  "sample": false
+  "url": "https://www.twitch.tv/actuallyiamqord/clip/EnchantingFamousIcecreamDxCat-HkVGRDjDZT6zoBxe?range=all"
 }
+
 ]
