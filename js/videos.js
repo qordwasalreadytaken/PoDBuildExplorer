@@ -1,7 +1,7 @@
 "use strict";
 
 const classOrder = ["Amazon", "Assassin", "Barbarian", "Druid", "Necromancer", "Paladin", "Sorceress"];
-const hiddenAccounts = new Set(["qles", "sethy", "zardoz"]);
+const hiddenAccounts = new Set(["qles", "sethy"]);
 const classIcons = {
   Amazon: "cama.png",
   Assassin: "casn.png",
